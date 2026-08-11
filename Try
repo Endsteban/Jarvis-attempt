@@ -1,1 +1,2 @@
-git remote add origin <https://github.com/Avinashb722/jarvis-ai-assistant.git>
+git clone https://github.com/Avinashb722/jarvis-ai-assistant.git
+cd jarvis-ai-assistant
